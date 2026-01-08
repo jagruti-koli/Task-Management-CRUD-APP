@@ -1,0 +1,28 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "taskTitle": "Design Dashboard UI",
+      "taskDescription": "Create responsive dashboard layout",
+      "taskStatus": "Pending",
+      "priority": "High",
+      "dueDate": "2026-01-20"
+    },
+    {
+      "taskTitle": "jagruti koli",
+      "taskDescription": "This my First task",
+      "taskStatus": "Completed",
+      "priority": "High",
+      "dueDate": "2026-01-09",
+      "id": 2
+    },
+    {
+      "taskTitle": "jagruti koli",
+      "taskDescription": "This my First task",
+      "taskStatus": "In Progress",
+      "priority": "Medium",
+      "dueDate": "2026-01-09",
+      "id": 3
+    }
+  ]
+}
